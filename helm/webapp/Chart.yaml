@@ -1,0 +1,6 @@
+apiVersion: v2
+name: BIIRS0HW
+description: Multi-component cloud native application in a realistic environment. A Two-Tier Web Application with Nginx, Python, Kubernetes HPA and Helm
+type: application
+version: 1.0.0
+appVersion: "1.0"
